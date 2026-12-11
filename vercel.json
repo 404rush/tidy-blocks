@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/reveal", "destination": "/" },
+    { "source": "/hunt-done", "destination": "/" }
+  ]
+}
