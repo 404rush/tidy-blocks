@@ -1,7 +1,7 @@
 # Tidy Blocks
 
 A cheerful block puzzle that is secretly a social experiment on manipulative game design.
-Made by rush ﹏𓊝﹏
+Built by Arush ﹏𓊝﹏
 
 ## How the experiment works
 
